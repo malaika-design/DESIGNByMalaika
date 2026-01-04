@@ -1,0 +1,115 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #f4faff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header / Hero */
+.hero {
+    background: linear-gradient(to right, #8ec5fc, #e0f2ff);
+    color: #003366;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    text-decoration: none;
+    background: #ffffff;
+    color: #1e6fd9;
+    padding: 12px 28px;
+    border-radius: 25px;
+    margin: 0 10px;
+    font-weight: 600;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #1e6fd9;
+    color: white;
+}
+
+/* Sections */
+section {
+    padding: 55px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Section Headings */
+section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #1e6fd9;
+}
+
+/* About */
+.about p {
+    text-align: center;
+    font-size: 17px;
+    color: #444;
+}
+
+/* Services */
+.services ul {
+    list-style: none;
+    text-align: center;
+}
+
+.services li {
+    background: white;
+    margin: 12px auto;
+    padding: 14px;
+    max-width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(30, 111, 217, 0.15);
+    color: #003366;
+}
+
+/* Portfolio */
+.portfolio p {
+    text-align: center;
+    font-size: 17px;
+}
+
+/* Contact */
+.contact p {
+    text-align: center;
+    font-size: 18px;
+    color: #003366;
+}
+
+/* Footer */
+footer {
+    background: #e0f2ff;
+    color: #003366;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+}
