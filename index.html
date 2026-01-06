@@ -1,23 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Design by Malaika</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@supabase/supabase-js"></script>
+
+<script>
+  const supabaseUrl = "https://ocrciiclztjpcsmhplvi.supabase.com";
+  const supabaseKey = "sb_publishable_843g7sLa5cKNDC35WWfQGA_eFCphUz6";
+
+  const supabase = supabase.createClient(supabaseUrl, supabaseKey);
+</script>
+<script>
+  document.getElementById("addDataBtn").addEventListener("click", async () => {
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    const { data, error } = await supabase
+      .from("contacts")
+      .insert([
+        {
+          name: name,
+          email: email,
+          message: message
+        }
+      ]);
+
+    if (error) {
+      console.error(error);
+      alert(" Data send nahi hua");
+    } else {
+      alert(" Message successfully sent");
+      console.log(data);
+
+      // optional: form clear
+      document.getElementById("name").value = "";
+      document.getElementById("email").value = "";
+      document.getElementById("message").value = "";
+    }
+  });
+</script>
+
 </head>
 
 <body>
 
+    <script src="script.js"></script>
     <!-- Header Section -->
     <header class="hero">
         <h1>Design by Malaika</h1>
         <p>Creative • Modern • Elegant Designs</p>
+<div class="contact-box">
+  <h2>Contact Us</h2>
 
-        <div class="buttons">
-            <a href="#portfolio" class="btn">My Creations</a>
-            <a href="#contact" class="btn">Contact Me</a>
-        </div>
+  <input type="text" id="name" placeholder="Your Name">
+  <input type="email" id="email" placeholder="Your Email">
+  <textarea id="message" placeholder="Your Message"></textarea>
+
+  <button type="button" id="addDataBtn">Send Message</button>
+</div>
     </header>
 
     <!-- About Section -->
@@ -52,11 +98,37 @@
         <h2>Contact Me</h2>
         <p>Email: <strong>malaikabibi266@gmail.com</strong></p>
     </section>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+          
+    <!-- <button id="addDataBtn">Add Data</button> -->
+<script>
+  document.getElementById("addDataBtn").addEventListener("click", () => {
+    alert("Button clicked");
+  });
+</script>
+
+<script>
+  async function testConnection() {
+    const { data, error } = await supabase
+      .from("test")
+      .select("*");
+
+    console.log(data, error);
+  }
+
+  testConnection();
+</script>
+
+
 
     <!-- Footer -->
     <footer>
         <p>© 2026 Design by Malaika | All Rights Reserved</p>
+        
+
     </footer>
 
 </body>
+
+
 </html>

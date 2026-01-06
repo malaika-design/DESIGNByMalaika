@@ -113,3 +113,70 @@ footer {
     margin-top: 40px;
     font-size: 14px;
 }
+button {
+  display: block;
+  opacity: 1;
+  visibility: visible;
+}body {
+  font-family: Arial, sans-serif;
+  background: #f5f6f7;
+}
+
+.contact-box {
+  width: 380px;
+  margin: 80px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f0f0f0;   /* light grey */
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-box input::placeholder,
+.contact-box textarea::placeholder {
+  color: #777;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+  background: #fff;
+  border-color: #4a90e2;
+}
+
+/* Placeholder automatically hide when typing (default browser behavior) */
+
+.contact-box textarea {
+  resize: none;
+  height: 100px;
+}
+
+.contact-box button {
+  width: 100%;
+  padding: 12px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.contact-box button:hover {
+  background: #357abd;
+}
